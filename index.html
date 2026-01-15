@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乐山开放大学沐川分校2026年春季招生简章</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c5aa0;
+            --secondary-color: #3a7bd5;
+            --accent-color: #ff6b35;
+            --light-color: #f8f9fa;
+            --dark-color: #333;
+            --gray-color: #6c757d;
+            --border-radius: 8px;
+            --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: #f5f7fa;
+            padding-bottom: 40px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* 头部样式 */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+        
+        .header .school-name {
+            font-size: 2.2rem;
+            font-weight: 600;
+            border-top: 2px solid rgba(255, 255, 255, 0.3);
+            padding-top: 20px;
+            margin-top: 15px;
+            display: inline-block;
+        }
+        
+        .contact-info {
+            background-color: white;
+            color: var(--primary-color);
+            padding: 15px;
+            border-radius: var(--border-radius);
+            display: inline-block;
+            margin-top: 25px;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .contact-info i {
+            margin-right: 8px;
+        }
+        
+        /* 内容卡片样式 */
+        .section-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--accent-color);
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-title i {
+            margin-right: 12px;
+            font-size: 1.6rem;
+        }
+        
+        /* 专业列表样式 */
+        .program-level {
+            margin-bottom: 35px;
+        }
+        
+        .program-level h3 {
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .program-level h3 i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+        
+        .program-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        .program-tag {
+            background-color: #e9f0fa;
+            color: var(--primary-color);
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            border: 1px solid #d0dff0;
+        }
+        
+        .program-tag:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        /* 报名信息样式 */
+        .registration-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .info-item {
+            background-color: #f8fafd;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .info-item h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-item h4 i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+        
+        /* 材料列表样式 */
+        .material-list {
+            list-style-type: none;
+        }
+        
+        .material-list li {
+            padding: 12px 0;
+            border-bottom: 1px dashed #e0e0e0;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .material-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .material-list li i {
+            color: var(--accent-color);
+            margin-right: 12px;
+            margin-top: 3px;
+        }
+        
+        /* 地图和二维码区域 */
+        .location-qr {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .map-container, .qr-container {
+            background-color: #f8fafd;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            text-align: center;
+        }
+        
+        .map-placeholder {
+            background-color: #e0e8f5;
+            height: 250px;
+            border-radius: var(--border-radius);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 15px;
+            color: var(--primary-color);
+        }
+        
+        .map-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .qr-placeholder {
+            background-color: #f0f5ff;
+            height: 200px;
+            width: 200px;
+            margin: 20px auto;
+            border-radius: var(--border-radius);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--gray-color);
+            border: 2px dashed #c0d0f0;
+        }
+        
+        .qr-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header .school-name {
+                font-size: 1.8rem;
+            }
+            
+            .section-card {
+                padding: 20px;
+            }
+            
+            .registration-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .location-qr {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* 底部样式 */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--gray-color);
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .highlight {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        
+        .note {
+            background-color: #fff9e6;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            margin-top: 20px;
+            border-left: 4px solid #ffc107;
+            font-size: 0.95rem;
+        }
+        
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .stat-item {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            padding: 20px;
+            background-color: #f0f7ff;
+            border-radius: var(--border-radius);
+        }
+        
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            color: var(--gray-color);
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部区域 -->
+        <header class="header">
+            <h1>2026 春季招生简章</h1>
+            <div class="subtitle">国家承认学历 • 学信网可查 • 学习方式灵活</div>
+            <div class="school-name">乐山开放大学沐川分校</div>
+            
+            <div class="contact-info">
+                <i class="fas fa-phone-alt"></i>报名热线：<strong>0833-4608257</strong>
+            </div>
+        </header>
+        
+        <!-- 学校概况 -->
+        <section class="section-card">
+            <h2 class="section-title"><i class="fas fa-university"></i>学校概况</h2>
+            <p>乐山开放大学沐川分校是国家开放大学授权在沐川区域开展招生办学的唯一事业单位，具有国家承认学历，学信网可查，学习方式灵活，学位授予的优势，与沐川县教师进修学校合署办公。</p>
+            
+            <p>学校现有专兼职教师32人（其中副高级以上专业技术人员17人，正高级教师3人），开设有50余个本、专科专业。学校自2019年7月成立以来，本、专科毕业624人，取得学士学位15人，现有在籍学生312人。学校设备实施齐全，教育教学资源丰富，办学实力雄厚。</p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">32人</div>
+                    <div class="stat-label">专兼职教师</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+个</div>
+                    <div class="stat-label">本专科专业</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">624人</div>
+                    <div class="stat-label">已毕业学生</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">312人</div>
+                    <div class="stat-label">在籍学生</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 开设专业 -->
+        <section class="section-card">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i>开设专业</h2>
+            
+            <div class="program-level">
+                <h3><i class="fas fa-book"></i>本科层次 (学制2.5年)</h3>
+                <div class="program-tags" id="undergraduate-programs">
+                    <!-- 本科专业将通过JavaScript动态添加 -->
+                </div>
+            </div>
+            
+            <div class="program-level">
+                <h3><i class="fas fa-certificate"></i>专科层次 (学制2.5年)</h3>
+                <div class="program-tags" id="college-programs">
+                    <!-- 专科专业将通过JavaScript动态添加 -->
+                </div>
+            </div>
+            
+            <div class="program-level">
+                <h3><i class="fas fa-user-graduate"></i>中专层次 (学制1年)</h3>
+                <div class="program-tags" id="secondary-programs">
+                    <!-- 中专专业将通过JavaScript动态添加 -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- 报名方式 -->
+        <section class="section-card">
+            <h2 class="section-title"><i class="fas fa-edit"></i>报名方式</h2>
+            
+            <div class="registration-info">
+                <div class="info-item">
+                    <h4><i class="far fa-calendar-alt"></i>报名时间</h4>
+                    <p><strong>2026年1月1日 - 3月20日</strong></p>
+                    <p class="note">请务必在报名截止日期前完成报名手续</p>
+                </div>
+                
+                <div class="info-item">
+                    <h4><i class="fas fa-map-marker-alt"></i>报名地址</h4>
+                    <p>乐山开放大学沐川分校办公室</p>
+                    <p>(沐溪镇沐源路81号，沐川县青少年活动中心内)</p>
+                </div>
+                
+                <div class="info-item">
+                    <h4><i class="fas fa-phone"></i>报名咨询电话</h4>
+                    <p><strong>0833-4608257</strong></p>
+                    <p>工作日：上午8:30-12:00，下午14:30-17:30</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 报名材料 -->
+        <section class="section-card">
+            <h2 class="section-title"><i class="fas fa-clipboard-list"></i>报名材料</h2>
+            
+            <ul class="material-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>中专：</strong>身份证正反面复印件、两寸蓝底证件照（电子版一份，纸质版2张）。
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>专科：</strong>身份证正反照片、高中或中专毕业证照片。
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>本科：</strong>身份证正反照片、专科毕业证照片、教育部学历证书电子注册备案表。
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>其他要求：</strong>
+                        <ul style="margin-top: 8px; padding-left: 20px;">
+                            <li>报读药学专业的，需提交在岗工作证明照片；</li>
+                            <li>报读护理专业的，需提交在岗工作证明照片及护士资格证照片或执业资格证照片；</li>
+                            <li>异地生（省外）报名，需提交与招生老师合影。</li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        
+        <!-- 地址导航与网上报名 -->
+        <section class="section-card">
+            <h2 class="section-title"><i class="fas fa-map-signs"></i>地址导航与网上报名</h2>
+            
+            <div class="location-qr">
+                <div class="map-container">
+                    <h3><i class="fas fa-directions"></i>地址导航</h3>
+                    <p>乐山开放大学沐川分校（沐溪镇沐源路81号，沐川县青少年活动中心内）</p>
+                    
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>地图位置：沐川县沐溪镇沐源路81号</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px;">使用腾讯地图、高德地图等导航软件可搜索直达</p>
+                    </div>
+                    
+                    <p style="margin-top: 15px;"><strong>附近地标：</strong>醉氧公园、沐川县青少年活动中心</p>
+                </div>
+                
+                <div class="qr-container">
+                    <h3><i class="fas fa-mobile-alt"></i>网上报名</h3>
+                    <p>长按识别下方二维码可进行网上报名</p>
+                    
+                    <div class="qr-placeholder">
+                        <i class="fas fa-qrcode"></i>
+                        <p>报名二维码</p>
+                    </div>
+                    
+                    <p class="note" style="text-align: left; margin-top: 20px;">
+                        <i class="fas fa-lightbulb"></i> 提示：使用手机扫描二维码可直接进入报名页面，填写相关信息并提交即可完成预报名。
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>© 2026 乐山开放大学沐川分校 版权所有</p>
+            <p>国家开放大学授权办学单位 • 沐川县唯一官方招生点</p>
+            <p style="margin-top: 10px;">咨询电话：<span class="highlight">0833-4608257</span> | 地址：沐溪镇沐源路81号</p>
+        </footer>
+    </div>
+
+    <script>
+        // 专业数据
+        const undergraduatePrograms = [
+            "汉语言文学", "法学", "行政管理", "学前教育", "小学教育", 
+            "采矿工程", "土木工程", "会计学", "化学工程与工艺", "人力资源管理",
+            "护理学", "公共事业管理(家庭及社会教育指导方向)", "书法学", "英语", 
+            "计算机科学与技术", "金融学", "工商管理", "公共事业管理(卫生事业管理方向)", 
+            "数学与应用数学", "机械设计制造及其自动化", "工程造价", "市场营销", 
+            "汉语言文学(师范方向)", "水利水电工程", "健康服务与管理", "农村区域发展", 
+            "药学", "社会工作", "社会体育指导与管理", "网络与新媒体", "计算机科学与技术"
+        ];
+        
+        const collegePrograms = [
+            "行政管理", "畜牧兽医", "建设工程管理", "法律事务", "人力资源管理",
+            "现代物流管理", "药学", "护理", "应用化工技术", "学前教育", 
+            "中文", "工程造价", "大数据技术", "社会工作", "水利水电工程智能管理",
+            "林业技术", "大数据与会计", "机电一体化技术", "市场营销", "金融服务与管理",
+            "汽车检测与维修技术", "城市燃气工程技术", "工商企业管理", "建筑工程技术",
+            "安全技术与管理", "体育运营与管理"
+        ];
+        
+        const secondaryPrograms = [
+            "建筑工程施工", "旅游服务与管理", "计算机应用", "汽车运用与维修", 
+            "采矿技术", "社区公共事务管理", "机电技术应用"
+        ];
+        
+        // 动态添加专业标签
+        function addProgramTags(containerId, programs) {
+            const container = document.getElementById(containerId);
+            programs.forEach(program => {
+                const tag = document.createElement('div');
+                tag.className = 'program-tag';
+                tag.textContent = program;
+                container.appendChild(tag);
+            });
+        }
+        
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            addProgramTags('undergraduate-programs', undergraduatePrograms);
+            addProgramTags('college-programs', collegePrograms);
+            addProgramTags('secondary-programs', secondaryPrograms);
+            
+            // 添加交互效果：点击专业标签显示选中效果
+            const programTags = document.querySelectorAll('.program-tag');
+            programTags.forEach(tag => {
+                tag.addEventListener('click', function() {
+                    this.classList.toggle('selected');
+                });
+            });
+            
+            // 当前年份更新
+            const currentYear = new Date().getFullYear();
+            if (currentYear > 2026) {
+                document.querySelector('h1').innerHTML = `2026 春季招生简章 <span style="font-size: 1rem; background: #ff6b35; color: white; padding: 3px 10px; border-radius: 20px; margin-left: 10px;">历史资料</span>`;
+            }
+        });
+    </script>
+</body>
+</html>
